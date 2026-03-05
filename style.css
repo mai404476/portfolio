@@ -343,17 +343,17 @@ h2 span {
     border-right: 1px solid #fff;
 }
 
-#outline ul li {
-    display: flex;
-    flex-direction: row;
-    padding: 24px 0;
-    border-bottom: 1px solid #253958;
-    font-weight: 300;
+#highlights ul li {
+  display: flex;
+  flex-direction: row;
+  padding: 24px 0;
+  border-bottom: 1px solid #253958;
+  font-weight: 300;
 }
 
-#outline ul li h4 {
-    flex: 0 0 200px;
-    font-weight: 600;
+#highlights ul li h4 {
+  flex: 0 0 200px;
+  font-weight: 600;
 }
 
 .cap {
