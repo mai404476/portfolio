@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>フォーム入力内容の確認 | コラージュと油画 欠片のかがやき</title>
+    <link rel="stylesheet" href="css/style.css">
+     <script src="script.js"></script>
+    <style>
+        .result {
+            border-collapse: collapse;
+        }
+        .result th, .result td {
+            border: 1px solid #ccc;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body id="top">
+    <!-- ヘッダー -->
+    <header class="header">
+        <div class="logo">
+            <div class="logomark"><a href="index.html"><img src="images/logo1.png" alt="コラージュと油画 欠片のかがやき"></a></div>
+        </div>
+        <button class="hamburger" aria-label="メニュー" aria-controls="nav-menu" aria-expanded="false">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+        <nav id="nav-menu" class="nav" aria-hidden="true">
+            <ul>
+                <li class="nav__item"><a href="index.html" class="nav__link">ホーム</a></li>
+                <li class="nav__item"><a href="index.html#news" class="nav__link">お知らせ</a></li>
+                <li class="nav__item"><a href="index.html#highlights" class="nav__link">概要・アクセス</a></li>
+                <li class="nav__item"><a href="highlight.html" class="nav__link">見どころ</a></li>
+                <li class="nav__item"><a href="ticket.html" class="nav__link">チケット</a></li>
+                <li class="nav__item"><a href="goods.html" class="nav__link">図録・グッズ</a></li>
+                <li class="nav__item"><a href="contact.html" class="nav__link">お問い合わせ</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- ヘッダーここまで -->
+    <!-- 見出し&ヒーロー -->
+    <h1 class="hero contact">お問い合わせ</h1>
+    <!-- 見出し&ヒーローここまで -->
+    <!-- メイン -->
+    <main>
+        <h2>フォームの入力内容は正しく送信されていますか？</h2>
+        <table id="result" class="result">
+            <tr>
+                <th>設問</th>
+                <th>入力内容</th>
+            </tr>
+        </table>
+    </main>
+    <!-- メインここまで -->
+    <!-- フッター -->
+    <footer>
+        <div class="gotop">
+            <a href="#top"><img src="images/gotop.svg" alt="ページトップへ戻る"></a>
+        </div>
+        <p class="copyright">&copy; コラージュと油画 欠片のかがやき</p>
+    </footer>
+    <!-- フッターここまで -->
+    <script>
+        'use strict';
+
+        const render = function(q) {
+            const parent = document.getElementById('result');
+            for (const item of q) {
+                parent.insertAdjacentHTML('beforeend', `<tr><td>${item[0]}</td><td>${item[1]}</td></tr>`);
+            }
+        }
+
+        window.addEventListener('DOMContentLoaded', (e) => {
+            try {
+                const urlParam = decodeURIComponent(location.search.replace(/\+/g, ' ')).slice(1);
+                const qList = urlParam.split('&');
+                const queries = [];
+                for (const item of qList) {
+                    const split = item.split('=');
+                    queries.push([split[0], split[1].split('<').join('&lt;').split('>').join('&gt;')]);
+                }
+                render(queries);
+            } catch(err) {
+                console.log(err);
+            }
+        });
+    </script>
+</body>
+</html>

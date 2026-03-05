@@ -1,0 +1,567 @@
+/* すべてのページに適用される設定 */
+html {
+    font-size: 16px;
+    font-family: sans-serif;
+    }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 0 0 0 0;
+}
+p, li, td {
+    line-height: 1.7;
+}
+a:link {
+    color: #F07D34;
+    text-decoration: none;
+}
+a:visited {
+    color: #F07D34;
+    text-decoration: none;
+}
+a:hover {
+    color: #F07D34;
+    text-decoration: underline;
+}
+a:active {
+    color: #F07D34;
+    text-decoration: underline;
+}
+img {
+    max-width: 100%;
+}
+
+/* すべてのページに適用 - ヘッダー */
+.header-box{
+    height: 100px;
+    background: rgba(0, 0, 0, .10);
+}
+.header {
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   background: rgba(255, 255, 255, 1);
+   z-index: 100;
+   display: flex;
+   justify-content: flex-start;
+    align-items: center;
+   padding-left: 20px;
+}
+.logo {
+    width: 40%;
+    height: 80px;
+    background: rgba(255, 255, 255, 1);
+     background-size: contain; 
+}
+.hamburger {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 100;
+  width: 48px;
+  height: 48px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.hamburger__line {
+  position: absolute;
+  left: 11px;
+  width: 26px;
+  height: 2px;
+  background-color: #333;
+  transition: all .4s;
+}
+
+.hamburger__line:nth-of-type(1) {
+  top: 14px;
+}
+.hamburger__line:nth-of-type(2) {
+  top: 23px;
+}
+.hamburger__line:nth-of-type(3) {
+  top: 32px;
+}
+
+/* メニューオープン時 */
+.hamburger.active .hamburger__line:nth-of-type(1) {
+  transform: translateY(9px) rotate(-45deg);
+}
+.hamburger.active .hamburger__line:nth-of-type(2) {
+  opacity: 0;
+}
+.hamburger.active .hamburger__line:nth-of-type(3) {
+  transform: translateY(-9px) rotate(45deg);
+}
+
+.nav {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 300px;
+  height: 100vh;
+  background-color: #fff;
+  box-shadow: 2px 0 4px rgba(0,0,0,.1);
+  transform: translateX(100%);
+  transition: transform .4s;
+  z-index: 90;
+}
+
+.nav.active {
+  transform: translateX(0);
+}
+
+.nav__list {
+  margin: 0;
+  padding: 100px 0 0;
+  list-style: none;
+}
+
+.nav__item {
+  padding: 0 20px;
+}
+
+.nav__link {
+  display: block;
+  padding: 15px 0;
+  color: #333;
+  text-decoration: none;
+  border-bottom: 1px solid #eee;
+}
+
+.nav a:link {
+    color: #253958;
+}
+.nav a:visited {
+    color: #253958;
+}
+.nav a:hover {
+    text-decoration: none;
+}
+.nav a:active {
+    text-decoration: none;
+}
+
+/* すべてのページに適用 - ヒーロー */
+.hero {
+  background-size: cover;
+  background-position: center;
+}
+.hero-header {
+  margin-top: 7%;
+  position: relative;
+  width: 100%;
+    object-fit: cover;
+  height: 120vh;
+  min-height: 500px;
+  background: url(../images/IMG_hero.jpg) no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+
+.hero.highlights {
+  margin-top: 7%;
+  position: relative;
+  width: 100%;
+  height: 40vh;
+  background-image: url(../images/PBXZ6782.JPG);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero.goods {
+  margin-top: 7%;
+  position: relative;
+  width: 100%;
+  height: 40vh;
+  background-image: url(../images/IMG_7810.jpg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+.hero.ticket {
+  margin-top: 7%;
+  position: relative;
+  width: 100%;
+  height: 40vh;
+  background-image: url(../images/LUBZ8982.JPG);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+.hero.contact {
+  margin-top: 7%;
+  position: relative;
+  width: 100%;
+  height: 40vh;
+  background-image: url(../images/IMG_5995.JPG);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+/* すべてのページに適用 - メイン */
+main {
+    margin: 90px auto 90px auto;
+    max-width: 1000px;
+}
+main h2{
+    margin: 60px 0 0 0;
+
+    padding: 5px 0 0 0;
+}
+main h4{
+    margin: 0 0 20px 0;
+    border-bottom: 2px solid #253958;
+    padding: 0 0 5px 0;
+    color: #253958;
+    font-size: 1.3rem;
+}
+
+/* すべてのページに適用 - フッター */
+.gotop {
+    text-align: center;
+}
+.copyright {
+    margin-top: 20px;
+    margin-bottom: 0;
+    padding-top: 75px;
+    padding-bottom: 75px;
+    background: linear-gradient(50deg, #e0ccff,#1a1633);
+    color: white;
+    text-align: center;
+}
+
+/* 個別のスタイル */
+/* index.html */
+
+.swiper .swiper-button-prev, .swiper .swiper-button-next {
+    background-color: #A71C4B;
+    opacity: 0.5;
+    color: #fff;
+    border-radius: 1000px;
+    width: 50px;
+    height: 50px;
+    transition: all 0.3s;
+}
+ .swiper {
+   width: 100%; 
+   height: 400px; 
+   margin: 50px auto; 
+        }
+ .swiper-slide {
+   display: flex; 
+   justify-content: center; 
+   align-items: center; 
+   font-size: 30px; 
+   font-weight: bold;
+   background-color: #f0f0f0; 
+   color: #333;
+        }
+ .swiper-slide:nth-child(even) { 
+            background-color: #e0e0e0;
+        }
+
+
+.logo-whale {
+    text-align: center;
+}
+
+h3{
+    margin-top: 20px;
+   margin-bottom: 100px;
+   text-align: center;
+} 
+
+
+h2 {
+    color: #A71C4B;
+    font-size: 33px;
+    position: relative;
+    display: block;
+    margin: 1rem 0;
+}
+
+h2.gr {
+    color: #253958;
+
+}
+h2 span {
+    margin-top: 1rem;
+    display: block;
+    font-size: 20px;
+}
+
+.newswrapper {
+    max-width: 1040px;
+    width: 100%;
+    height: 280px;
+    background-color: #fff;
+    border: 2px solid #253958;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.newswrapper ul .newsitem {
+    padding: 16px 0;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    line-height: 20px;
+}
+.newswrapper ul {
+    width: 992px;
+    height: 262px;
+    margin: 0 auto;
+    padding: 0 24px;
+    text-align: center;
+    overflow: auto;
+}
+.newswrapper ul .newsitem span {
+    display: block;
+    padding-right: 24px;
+    border-right: 1px solid #fff;
+}
+
+#outline ul li {
+    display: flex;
+    flex-direction: row;
+    padding: 24px 0;
+    border-bottom: 1px solid #253958;
+    font-weight: 300;
+}
+
+#outline ul li h4 {
+    flex: 0 0 200px;
+    font-weight: 600;
+}
+
+.cap {
+    font-size: 12px;
+    line-height: 20px;
+}
+
+.cap::before{
+    content: "※";
+}
+
+.cap_2::marker{
+    unicode-bidi: isolate;
+    font-variant-numeric: tabular-nums;
+    text-transform: none;
+    text-indent: 0px !important;
+    text-align: start !important;
+    text-align-last: auto !important;
+
+}
+
+.text{
+    text-align: center;
+}
+
+section h4 {
+    display: block;
+    margin-block-start: 1.33em;
+    margin-block-end: 1.33em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+
+ul {
+    list-style: none;
+}
+
+/* highlight.html */
+.pict_me {
+    display: flex;
+    justify-content: space-between;
+}
+
+.pict_me {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.pict_me figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.auther,
+.title_3 {
+  display: block;
+  line-height: 1.4;
+}
+
+.title_2,
+.text_2 {
+  margin: 0;
+}
+
+.pict_me img {
+  width: 200px;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pict_me .auther{
+    margin: 0;
+  padding: 0;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.canvas{
+    margin: 10px 0 0;
+  padding: 0;
+}
+.pict_me .disp{
+    margin: 10px 0 0;
+  padding: 0;
+}
+.highlight_2{
+    margin-top: 10px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+}
+.highlight_2 .title_2 {
+  margin-top: 10px;
+  padding: 0;
+  font-weight: bold;
+  font-size: 18px;
+}
+.highlight_2 .text_2 {
+  margin: 10px 0 0;
+  padding: 0;
+}
+
+
+.pict_me .image {
+  overflow: hidden;
+  position: relative;
+}
+.pict_me .image::before {
+  content: "";
+  display: block;
+  padding-top: 58%;
+}
+.pict_me .image img {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+}
+
+
+
+/* menu.html */
+.c_text_with_image {
+    display: grid;
+    grid-template: " image text " auto / 35% 1fr;
+    gap: var(--space-gap);
+    place-items: center start;
+}
+.c_text_with_image>.image {
+    grid-area: image;
+}
+.c_image {
+    width: 350px;
+    overflow: hidden;
+}
+.items {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+
+/* contact.html */
+form {
+    margin: 0 auto;
+    max-width: 640px;
+}
+input[type="text"], textarea {
+    padding: 6px;
+    width: 100%;
+    font-size: 1rem;
+}
+textarea {
+    height: 140px;
+}
+.submit {
+    text-align: center;
+}
+input[type="submit"] {
+    border: none;
+    padding: 20px;
+    width: 200px;
+    background-color: #253958;
+    color: #FFFFFF;
+    font-size: 1rem;
+}
+
+/* モバイル対応 */
+@media(max-width: 768px) {
+    .nav ul {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    main {
+        padding: 0 4%;
+    }
+
+    /* index.html */
+    .hero-header {
+      height: 80vh;
+      margin-top: 60px; 
+      background-position: center top;
+      padding: 0 16px; 
+      background: url(../images/IMG_head_phon3.jpg) no-repeat center top/cover;
+}
+/* highlight.html */
+.pict_me {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pict_me img {
+    max-width: 100%;
+  }
+
+  .highlight_2 {
+    margin-top: 20px;
+    padding: 10px;
+  }
+    /* menu.html */
+    .items {
+        grid-template-columns: 1fr 1fr;
+    }
+}
